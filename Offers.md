@@ -1,3 +1,4 @@
+```javascript
 {
 	"name": { type: "string", minLength: 3 },
 	"email": { type: "string", pattern: ['email'] },
@@ -25,3 +26,4 @@
 	},
 	"type": { type: "string", minLength: 1 }
 }
+```
